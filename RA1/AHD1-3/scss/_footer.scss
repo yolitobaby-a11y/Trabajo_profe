@@ -1,0 +1,82 @@
+// _footer.scss
+
+.footer {
+    background-color: darken($bg-color, 2%);
+    padding: 4rem 5% 2rem;
+    border-top: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.footer-content {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 2rem;
+    margin-bottom: 3rem;
+
+    @include respond-to('tablet') {
+        grid-template-columns: 2fr 1fr 1fr;
+    }
+}
+
+.footer-brand {
+    h2 {
+        font-size: 1.5rem;
+        margin-bottom: 1rem;
+        span {
+            color: $primary-color;
+        }
+    }
+    p {
+        color: $text-muted;
+        max-width: 300px;
+    }
+}
+
+.footer-links, .footer-social {
+    h3 {
+        font-size: 1.1rem;
+        margin-bottom: 1.5rem;
+        color: $text-light;
+    }
+    
+    ul li {
+        margin-bottom: 0.8rem;
+        a {
+            color: $text-muted;
+            transition: $transition-main;
+            &:hover {
+                color: $primary-color;
+            }
+        }
+    }
+}
+
+.social-icons {
+    display: flex;
+    gap: 1rem;
+    
+    a {
+        width: 40px;
+        height: 40px;
+        border-radius: 50%;
+        background: rgba(255,255,255,0.05);
+        @include flex-center;
+        color: $text-light;
+        transition: $transition-main;
+        
+        &:hover {
+            background: $primary-color;
+            color: white;
+            transform: translateY(-3px);
+        }
+    }
+}
+
+.footer-bottom {
+    text-align: center;
+    padding-top: 2rem;
+    border-top: 1px solid rgba(255, 255, 255, 0.05);
+    color: $text-muted;
+    font-size: 0.9rem;
+}

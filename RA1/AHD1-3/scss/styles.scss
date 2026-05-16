@@ -1,0 +1,10 @@
+// styles.scss
+
+// Importar parciales en el orden correcto
+@import 'variables';
+@import 'mixins';
+@import 'base';
+@import 'navbar';
+@import 'hero';
+@import 'projects';
+@import 'footer';

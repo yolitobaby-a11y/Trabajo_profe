@@ -1,0 +1,22 @@
+// _variables.scss
+
+// Colors - Dark modern theme
+$primary-color: #00d2ff;
+$secondary-color: #3a7bd5;
+$accent-color: #10b981; // Green accent for tags
+$bg-color: #0f172a;
+$surface-color: #1e293b;
+$text-light: #f8fafc;
+$text-muted: #94a3b8;
+
+// Typography
+$font-main: 'Inter', sans-serif;
+
+// Breakpoints
+$bp-mobile: 480px;
+$bp-tablet: 768px;
+$bp-desktop: 1024px;
+
+// Shadows & Transitions
+$box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.5), 0 4px 6px -2px rgba(0, 0, 0, 0.25);
+$transition-main: all 0.3s ease-in-out;

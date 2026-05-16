@@ -1,0 +1,84 @@
+// _base.scss
+
+*, *::before, *::after {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: $font-main;
+    background-color: $bg-color;
+    color: $text-light;
+    line-height: 1.6;
+    overflow-x: hidden;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+ul {
+    list-style: none;
+}
+
+.highlight {
+    background: linear-gradient(to right, $primary-color, $secondary-color);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    font-weight: 700;
+}
+
+.btn {
+    display: inline-block;
+    padding: 0.8rem 2rem;
+    border-radius: 50px;
+    font-weight: 600;
+    transition: $transition-main;
+    cursor: pointer;
+    border: none;
+    text-align: center;
+    
+    &-primary {
+        background: linear-gradient(to right, $primary-color, $secondary-color);
+        color: white;
+        box-shadow: 0 4px 15px rgba(0, 210, 255, 0.3);
+        
+        &:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 8px 25px rgba(0, 210, 255, 0.5);
+        }
+    }
+    
+    &-secondary {
+        background: transparent;
+        color: $text-light;
+        border: 2px solid $text-muted;
+        
+        &:hover {
+            border-color: $primary-color;
+            color: $primary-color;
+        }
+    }
+}
+
+.btn-outline {
+    display: inline-block;
+    padding: 0.6rem 1.5rem;
+    border-radius: 30px;
+    font-weight: 600;
+    border: 2px solid white;
+    color: white;
+    transition: $transition-main;
+    
+    &:hover {
+        background: white;
+        color: $bg-color;
+    }
+}
